@@ -121,9 +121,24 @@
   object-fit: cover;
 }
 
+/* Portrait phone photos: three side by side instead of one stretched picture */
+.hero-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4px;
+}
+
 @media (max-width: 860px) {
   .page-hero {
     grid-template-columns: 1fr;
+  }
+
+  .hero-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-strip img + img {
+    display: none;
   }
 }
 
