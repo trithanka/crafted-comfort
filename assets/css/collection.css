@@ -95,6 +95,11 @@
   transform: scale(1.05);
 }
 
+/* Portrait phone photos (BnB cottage) */
+.gallery-tall .gallery-open {
+  aspect-ratio: 3 / 4;
+}
+
 .gallery-cap {
   position: absolute;
   inset: auto 0 0;
